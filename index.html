@@ -169,18 +169,204 @@ tr.tot td{background:var(--soft);font-weight:700}
 @keyframes bar{0%,10%{transform:scaleX(0)}50%,100%{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 @media print{html,body{background:#fff}header,main,.bar,footer,.tabs,.pane{display:none!important}#rep{display:block}h2,table,.box{break-inside:avoid}}
+/* ===== v2: áreas comercial y técnica ===== */
+.areas{max-width:1180px;margin:10px auto 0;padding:0 16px;display:flex;flex-direction:column;gap:8px}
+.areas .tabs{display:flex;flex-wrap:wrap;gap:6px;border:0;padding:0;margin:0;overflow:visible}
+.areas .tabs button{border:1px solid var(--line);border-radius:20px;padding:6px 13px;margin:0;background:var(--card);color:var(--ink);font-weight:600;font-size:.86rem}
+.areas .tabs button.on{background:var(--accent);color:var(--onacc,#fff);border-color:var(--accent);margin:0}
+.area{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card)}
+.area.com{border-left:5px solid #d9822b}.area.tec{border-left:5px solid #2f6fd6}
+.alab{font-weight:800;font-size:.82rem;white-space:nowrap;min-width:6.5em}
+.area .tabs button{background:var(--bg)}
+.flowgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:10px}
+.flow{border:1px solid var(--line);border-radius:12px;padding:14px}
+.flow.com{border-top:5px solid #d9822b}.flow.tec{border-top:5px solid #2f6fd6}
+.flow h3{margin:0 0 8px;font-size:1.05rem}.flow h3 span{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+.flow ol{margin:0;padding-left:22px}.flow li{margin:8px 0}
+.flow li button{border:0;background:none;color:var(--accent);font:inherit;font-weight:700;cursor:pointer;padding:0;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.flow li small{display:block;color:var(--muted);font-size:.82rem}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:8px 16px}
+.dgrid div{border-bottom:1px solid var(--line);padding:6px 0}.dgrid span{display:block;font-size:.78rem;color:var(--muted)}.dgrid b{font-size:.92rem}
+.cgrid2{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:880px){.cgrid2{grid-template-columns:minmax(0,1fr)}}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+h3.oh{margin:16px 0 0;font-size:.92rem}
+textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:.88rem}
+.reco .rtag{font-size:.8rem;font-weight:700;color:var(--muted)}
+.reco .rname{font-size:1.7rem;font-weight:800;line-height:1.15;margin:2px 0 8px;color:var(--accent)}
+.reco ul{margin:0 0 10px;padding-left:20px}.reco li{margin:4px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--accent);color:var(--onacc,#fff);border-color:var(--accent)}
+.hb{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:10px;align-items:center;margin:8px 0;font-size:.88rem}
+.hb .hl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb .ht{background:var(--bg);border-radius:6px;height:22px;overflow:hidden;display:block}
+.hb .ht i{display:block;height:100%;border-radius:6px}.hb i.g{background:#d9822b}.hb i.e{background:var(--accent)}
+.hb b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--bg)}
+.stk i,.leg i{display:block;height:100%}.s0{background:#7a8a99}.s1{background:#d9822b}.s2{background:#2f6fd6}.s3{background:#b9a23b}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:.8rem;color:var(--muted);margin:6px 0 10px}.leg span{display:flex;align-items:center;gap:5px}.leg i{width:12px;height:12px;border-radius:3px}
+.qrw{display:flex;gap:14px;align-items:center;margin-top:12px;flex-wrap:wrap}#aQr{background:#fff;padding:6px;border-radius:8px;min-height:20px}
+.tscroll{overflow-x:auto}
+tr.kr td{background:var(--soft)}
+.wl{display:flex;align-items:center;gap:8px;min-width:150px}.wl i{display:block;height:12px;border-radius:3px}.wl i.o{background:var(--accent)}.wl i.e{background:#b8c1cc}.wl span{white-space:nowrap;font-size:.85rem}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:12px 0}
+.vs>div{border:1px solid var(--line);border-radius:10px;padding:12px}.vs span{font-size:.8rem;color:var(--muted);display:block}.vs b{font-size:1.4rem;display:block}.vs small{color:var(--muted)}
+.vs .vsk{background:var(--soft);border-color:var(--accent)}
+.prof{width:100%;height:auto;display:block;margin:8px 0}.prof .pa{fill:var(--line)}.prof .ps{fill:none;stroke:var(--accent);stroke-width:3}.prof .pd{fill:var(--accent)}.prof .pt{font-size:12px;fill:var(--muted)}
+.fq{border-bottom:1px solid var(--line);padding:8px 0}.fq summary{cursor:pointer;font-weight:600}.fq p{margin:6px 0 2px;font-size:.92rem}
+#fqQ{margin:8px 0;font-size:16px}
+#fqT button.on,#objF button.on{background:var(--accent);color:var(--onacc,#fff);border-color:var(--accent)}
+@media(max-width:600px){.hb{grid-template-columns:minmax(0,1fr) auto}.hb .ht,.hb .stk{grid-column:1/-1;grid-row:2}.vs{grid-template-columns:minmax(0,1fr)}.twocol{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
 <header>
   <div class="brand"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" class="lg-bg"/><path d="M12 44 A20 20 0 0 1 52 44" class="lg-trk"/><path d="M12 44 A20 20 0 0 1 46.1 29.9" class="lg-arc"/><g class="lg-tk"><line x1="12" y1="44" x2="16" y2="44"/><line x1="17.9" y1="29.9" x2="20.7" y2="32.7"/><line x1="32" y1="24" x2="32" y2="28"/><line x1="46.1" y1="29.9" x2="43.3" y2="32.7"/><line x1="52" y1="44" x2="48" y2="44"/></g><path d="M34.5 27 L26 40 H31.5 L28.5 51 L38.5 35.5 H33 Z" class="lg-bolt"/></svg><div class="wm"><b>MF MOTOR INSIGHT</b><span>Inteligencia de costos para movilidad eléctrica</span></div></div>
-  <h1>⚡ Calculadora de carga de vehículo eléctrico — Ecuador</h1>
-  <p>Cada dato tiene una nota que explica qué es y cómo influye. Abajo verás conclusiones y observaciones según lo que ingreses.</p>
+  <h1>⚡ Calculadora y guía de vehículos eléctricos — Ecuador</h1>
+  <p>Área comercial para conversar con el cliente y área técnica para resolver dudas. Datos actualizados al 2-dic-2026.</p>
 </header>
 <div class="bar"><button id="tn">📝 Ocultar notas</button><button onclick="reporte()">🧾 Ver reporte</button><button id="theme">🌓 Tema</button></div>
-<nav class="tabs" role="tablist"><button class="on" data-tab="pCalc" data-mode="all" role="tab">🧮 Calculadora general</button><button data-tab="pCalc" data-mode="kia" role="tab"><span class="kbadge">KIA</span>Calculadora</button><button data-tab="pKia" role="tab">🏆 Beneficios KIA</button><button data-tab="pPts" role="tab">📍 Puntos de carga Kia</button><button data-tab="pObj" role="tab">💬 Objeciones</button><button data-tab="pConc" role="tab">📘 Conceptos técnicos</button></nav>
+<nav class="areas" aria-label="Secciones">
+ <div class="tabs" role="tablist"><button class="on" data-tab="pInicio" role="tab">🏠 Inicio: ¿por dónde empiezo?</button></div>
+ <div class="area com"><span class="alab">🤝 Comercial</span><div class="tabs" role="tablist"><button data-tab="pCaso" role="tab">🧭 Mi caso</button><button data-tab="pAhorro" role="tab">🚗 Su auto vs Kia</button><button data-tab="pComp" role="tab">⚖️ Competencia</button><button data-tab="pKia" role="tab">🏆 Beneficios Kia</button><button data-tab="pObj" role="tab">💬 Objeciones</button></div></div>
+ <div class="area tec"><span class="alab">🔧 Técnica</span><div class="tabs" role="tablist"><button data-tab="pConc" role="tab">📘 Conceptos</button><button data-tab="pCalc" data-mode="all" role="tab">🧮 Calculadora general</button><button data-tab="pCalc" data-mode="kia" role="tab"><span class="kbadge">KIA</span>Calculadora</button><button data-tab="pPts" role="tab">📍 Puntos de carga</button><button data-tab="pViaje" role="tab">🗺️ Viaje</button><button data-tab="pFaq" role="tab">❓ Preguntas técnicas</button></div></div>
+</nav>
 
-<div class="pane" id="pCalc">
+<div class="pane" id="pInicio">
+<div class="bwrap">
+ <div class="card">
+  <h2>¿Por dónde empiezo?</h2>
+  <p class="sm">La app tiene dos áreas. La <b>comercial</b> se usa frente al cliente para responder «¿cuánto ahorro yo?» y cerrar. La <b>técnica</b> resuelve las dudas de cómo funciona, cómo y dónde cargar.</p>
+  <div class="flowgrid">
+   <div class="flow com"><h3>🤝 Área comercial <span>con el cliente, en este orden</span></h3>
+    <ol>
+     <li><button data-go="pCaso">Mi caso en 60 segundos</button><small>5 preguntas → el Kia que le conviene y su ahorro mensual.</small></li>
+     <li><button data-go="pAhorro">Su auto frente a un Kia</button><small>Gasto mensual, cuota + energía y costo total a 160.000 km.</small></li>
+     <li><button data-go="pComp">Kia frente a la competencia</button><small>Autonomía en el mismo ciclo (WLTP) y argumento por rival.</small></li>
+     <li><button data-go="pKia">Beneficios Kia</button><small>Garantía, red de carga y talleres.</small></li>
+     <li><button data-go="pObj">Objeciones</button><small>Respuesta corta, datos y qué mostrar.</small></li>
+     <li><button data-go="pAhorro" data-scroll="resumenCli">Enviar resumen</button><small>WhatsApp o QR con su ahorro y tu contacto.</small></li>
+    </ol></div>
+   <div class="flow tec"><h3>🔧 Área técnica <span>para resolver dudas, de lo básico a lo aplicado</span></h3>
+    <ol>
+     <li><button data-go="pConc">Conceptos técnicos</button><small>kWh, kW, AC/DC, pérdidas y curva de carga.</small></li>
+     <li><button data-go="pCalc" data-mode="kia">Calculadora de carga</button><small>Costo, tiempo y km de una carga, general o Kia.</small></li>
+     <li><button data-go="pPts">Puntos de carga</button><small>Red Kia gratuita y electrolineras de pago.</small></li>
+     <li><button data-go="pViaje">Planificador de viaje</button><small>¿Llego? Energía con altura y paradas sugeridas.</small></li>
+     <li><button data-go="pFaq">Preguntas técnicas</button><small>78 respuestas con buscador: extintor, batería, lluvia…</small></li>
+    </ol></div>
+  </div>
+ </div>
+ <div class="card">
+  <h2>Datos con los que trabaja la app</h2>
+  <div class="dgrid" id="datosApp"></div>
+  <p class="sm">Revisa estos valores cada mes; cámbialos en cada pestaña si el cliente tiene otros. Fuentes: Aeade (El Universo, Primicias), Kia Ecuador, ARCERNNR, cotizador de mantenimientos Kia del concesionario.</p>
+ </div>
+</div>
+</div>
+
+<div class="pane hide" id="pCaso">
+<div class="bwrap"><div class="cgrid2">
+ <div class="card">
+  <h2>🧭 Mi caso en 60 segundos</h2>
+  <p class="note"><b>Cómo usarla:</b> haz las preguntas al cliente en voz alta y marca sus respuestas. El resultado cambia al instante.</p>
+  <label for="cKm">¿Cuántos km recorre en un día normal?</label><input id="cKm" type="number" value="60" min="1">
+  <label for="cDias">¿Cuántos días al mes usa el auto?</label><input id="cDias" type="number" value="26" min="1" max="31">
+  <label for="cDuerme">¿Dónde duerme el auto?</label><select id="cDuerme"><option value="1">Casa con garaje (puede tener toma o wallbox)</option><option value="0.6">Edificio con parqueo asignado (requiere permiso)</option><option value="0">Calle o parqueo sin posibilidad de toma</option></select>
+  <label for="cViajes">¿Cuántas veces al mes sale de la ciudad?</label><select id="cViajes"><option value="0">Casi nunca</option><option value="1" selected>1 o 2 veces</option><option value="3">3 o más veces</option></select>
+  <label for="cViajeKm">Distancia típica de ese viaje (solo ida, km)</label><input id="cViajeKm" type="number" value="200">
+  <label for="cPax">¿Cuántas personas viajan normalmente?</label><select id="cPax"><option value="5">Hasta 5</option><option value="7">6 o 7</option><option value="c">Es para carga o negocio</option></select>
+  <label for="cPres">Presupuesto</label><select id="cPres"><option value="1">Hasta USD 30.000</option><option value="2" selected>USD 30.000 a 50.000</option><option value="3">Más de USD 50.000</option></select>
+  <label for="cAuto">¿Qué auto tiene hoy?</label><select id="cAuto"></select>
+ </div>
+ <div>
+  <div class="card reco" id="cRes"></div>
+ </div>
+</div></div>
+</div>
+
+<div class="pane hide" id="pAhorro">
+<div class="bwrap"><div class="cgrid2">
+ <div class="card">
+  <h2>🚗 Su auto frente a un Kia</h2>
+  <h3 class="oh">El auto que tiene hoy</h3>
+  <label for="aAuto">Modelo a gasolina</label><select id="aAuto"></select>
+  <div class="twocol"><div><label for="aKmgal">Rendimiento real (km/galón)</label><input id="aKmgal" type="number" step="0.1"></div><div><label for="aGal">Gasolina (USD/galón)</label><input id="aGal" type="number" step="0.01" value="3.12"></div></div>
+  <p class="note"><b>Rendimiento:</b> usa el que el cliente ve en su tablero. Los valores sugeridos son de ficha × 0,85 por tráfico y pendientes. <b>Gasolina:</b> Extra/Ecopaís USD 3,12 del 12-nov al 11-dic-2026.</p>
+  <h3 class="oh">El Kia eléctrico</h3>
+  <label for="aKia">Modelo Kia</label><select id="aKia"></select>
+  <div class="twocol"><div><label for="aKm">km por día</label><input id="aKm" type="number" value="60"></div><div><label for="aDias">Días al mes</label><input id="aDias" type="number" value="26"></div></div>
+  <div class="twocol"><div><label for="aTar">Tarifa en casa (USD/kWh)</label><input id="aTar" type="number" step="0.01" value="0.05"></div><div><label for="aCasa">% de carga en casa</label><input id="aCasa" type="number" value="90"></div></div>
+  <label for="aFuera">Precio de la carga fuera de casa (USD/kWh)</label><input id="aFuera" type="number" step="0.01" value="0.25">
+  <p class="note"><b>Tarifa VE:</b> 0,05 en horario valle (22:00–08:00) con medidor para vehículo eléctrico; sin él, la residencial ronda 0,10. <b>Fuera de casa:</b> 0 si carga en la red Kia; 0,25–0,29 en redes comerciales.</p>
+  <h3 class="oh">Financiamiento (opcional)</h3>
+  <div class="twocol"><div><label for="aPKia">Precio del Kia (USD)</label><input id="aPKia" type="number"></div><div><label for="aPGas">Precio del auto a gasolina que compraría (USD)</label><input id="aPGas" type="number" value="26000"></div></div>
+  <div class="twocol"><div><label for="aEnt">Entrada (%)</label><input id="aEnt" type="number" value="30"></div><div><label for="aPlazo">Plazo (meses)</label><input id="aPlazo" type="number" value="60"></div></div>
+  <label for="aTasa">Tasa anual (%)</label><input id="aTasa" type="number" step="0.1" value="15">
+  <p class="note"><b>Tasa:</b> ejemplo; pide la vigente al área de financiamiento. La cuota usa el sistema francés (cuota fija).</p>
+  <h3 class="oh">Costo total a 160.000 km</h3>
+  <div class="twocol"><div><label for="aMG">Mantenimiento gasolina 160.000 km</label><input id="aMG" type="number"></div><div><label for="aME">Mantenimiento Kia eléctrico 160.000 km</label><input id="aME" type="number"></div></div>
+  <label for="aMat">Matrícula e impuestos al año del auto a gasolina (USD)</label><input id="aMat" type="number" value="0">
+  <p class="note"><b>Mantenimiento:</b> se llena solo con el cotizador Kia (16 mantenimientos, IVA, alineación y filtro de A/C incluidos). Para otras marcas se usa el plan de un Kia del mismo segmento (Soluto, Seltos, Sportage o Sorento) como referencia: reemplázalo si conoces el real. <b>Matrícula:</b> ingresa la del cliente; el eléctrico paga tasa ANT de USD 10, Sppat USD 0 y no paga impuesto a la propiedad.</p>
+ </div>
+ <div>
+  <div class="kpis" id="aKpis"></div>
+  <div class="card"><h2>Gasto mensual en energía</h2><div id="aBars"></div><div id="aMsg"></div></div>
+  <div class="card"><h2>Cuota + energía al mes</h2><div id="aCuota"></div></div>
+  <div class="card"><h2>Costo total a 160.000 km</h2><div id="aTco"></div></div>
+  <div class="card" id="resumenCli"><h2>📲 Resumen para el cliente</h2>
+   <div class="twocol"><div><label for="aAse">Tu nombre</label><input id="aAse" placeholder="Asesor Kia"></div><div><label for="aTel">Tu teléfono</label><input id="aTel" placeholder="099 000 0000"></div></div>
+   <label for="aTxt">Mensaje (puedes editarlo)</label><textarea id="aTxt" rows="9"></textarea>
+   <div class="btns"><a id="aWa" class="btn pri" target="_blank" rel="noopener">Enviar por WhatsApp</a><button id="aCopy" class="btn" type="button">Copiar mensaje</button><button id="aLink" class="btn" type="button">Copiar enlace de este caso</button></div>
+   <div class="qrw"><div id="aQr"></div><p class="sm">El cliente escanea el código y abre esta misma comparación en su celular.</p></div>
+  </div>
+ </div>
+</div></div>
+</div>
+
+<div class="pane hide" id="pComp">
+<div class="bwrap">
+ <div class="card"><h2>⚖️ Kia frente a la competencia</h2>
+  <p class="note"><b>Regla de oro:</b> compara la misma batería y el mismo ciclo. Muchas marcas anuncian en CLTC o NEDC; llevados a WLTP, los de entrada quedan cerca de 300 km.</p>
+  <label for="cpSel">El cliente está mirando…</label><select id="cpSel"></select>
+  <div id="cpCard"></div>
+ </div>
+ <div class="card"><h2>Los 10 eléctricos más vendidos (ene–sep 2026) en el mismo ciclo</h2>
+  <div class="tscroll"><table id="cpTab"></table></div>
+  <p class="sm">Ventas: Aeade vía El Universo. WLTP oficial cuando la marca lo publica; si no, estimado con CLTC × 0,82 y NEDC × 0,85. Precios desde: Autoshow y Expreso (ago-2026), pueden ser de lanzamiento.</p>
+ </div>
+</div>
+</div>
+
+<div class="pane hide" id="pViaje">
+<div class="bwrap"><div class="cgrid2">
+ <div class="card"><h2>🗺️ Planificador de viaje</h2>
+  <label for="vO">Sale de</label><select id="vO"></select>
+  <label for="vD">Va a</label><select id="vD"></select>
+  <label for="vK">Kia eléctrico</label><select id="vK"></select>
+  <div class="twocol"><div><label for="vS">Sale con (%)</label><input id="vS" type="number" value="100"></div><div><label for="vL">Quiere llegar con (%)</label><input id="vL" type="number" value="15"></div></div>
+  <label for="vV">Forma de manejo</label><select id="vV"><option value="0.95">Tranquila (≤ 90 km/h)</option><option value="1" selected>Normal</option><option value="1.12">Rápida (≥ 110 km/h) o con A/C fuerte</option></select>
+  <p class="note"><b>Cómo calcula:</b> energía = km × consumo real + energía para subir (masa × gravedad × desnivel); en bajada recupera ≈ 50 % por regeneración. Distancias y alturas aproximadas.</p>
+ </div>
+ <div><div class="card" id="vRes"></div></div>
+</div></div>
+</div>
+
+<div class="pane hide" id="pFaq">
+<div class="bwrap">
+ <div class="card"><h2>❓ Preguntas técnicas</h2>
+  <p class="note"><b>Para dudas de dificultad media:</b> escribe una palabra (extintor, batería, lluvia, garantía, wallbox…) o elige un tema. Responde con tus palabras y, si hace falta, muestra la calculadora.</p>
+  <input id="fqQ" type="search" placeholder="Buscar: extintor, reparar batería, tarifa VE…">
+  <div class="chips" id="fqT"></div>
+  <p class="sm" id="fqN"></p>
+ </div>
+ <div class="ogrid" id="fqL"></div>
+</div>
+</div>
+
+<div class="pane hide" id="pCalc">
 <main>
 <section>
   <div class="card">
@@ -266,11 +452,11 @@ tr.tot td{background:var(--soft);font-weight:700}
     <label for="real">Autonomía real vs. declarada (%)</label><input id="real" type="number" min="40" max="110" value="85">
     <p class="note"><b>Qué es:</b> cuánto del rango oficial logras en la práctica. En Quito (altura, pendientes, tráfico) 80–90 % es razonable. Cuanto menor sea, más caro sale cada km.</p>
     <div class="row">
-      <div><label for="gtipo">Combustible</label><select id="gtipo"><option value="3.17">Extra / Ecopaís</option><option value="5.42">Súper (referencial)</option></select></div>
-      <div><label for="gp">USD/galón</label><input id="gp" type="number" step="0.01" value="3.17"></div>
+      <div><label for="gtipo">Combustible</label><select id="gtipo"><option value="3.12">Extra / Ecopaís (12-nov a 11-dic-2026)</option><option value="5.42">Súper (referencial)</option></select></div>
+      <div><label for="gp">USD/galón</label><input id="gp" type="number" step="0.01" value="3.12"></div>
     </div>
     <label for="kmgal">Rendimiento a gasolina (km/galón)</label><input id="kmgal" type="number" value="40">
-    <p class="note"><b>Para qué:</b> compara el costo de recorrer los mismos km con un auto a gasolina. Mientras MENOS km/galón rinda el auto, MÁS gasolina gasta y más caro sale (5 km/gal ≈ 47 L/100 km, un camión pesado; 40 km/gal ≈ 9,5 L/100 km, SUV compacto urbano). Precios vigentes del 12-oct al 11-nov-2026: Extra/Ecopaís 3,17 (fijado por el Gobierno); Súper 5,42 referencial (liberalizado, cada gasolinera cobra distinto).</p>
+    <p class="note"><b>Para qué:</b> compara el costo de recorrer los mismos km con un auto a gasolina. Mientras MENOS km/galón rinda el auto, MÁS gasolina gasta y más caro sale (5 km/gal ≈ 47 L/100 km, un camión pesado; 40 km/gal ≈ 9,5 L/100 km, SUV compacto urbano). Precios vigentes del 12-nov al 11-dic-2026: Extra/Ecopaís 3,12 (fijado por el Gobierno); Súper 5,42 referencial (liberalizado, cada gasolinera cobra distinto).</p>
     <label for="kmmes">Km que recorres al mes</label><input id="kmmes" type="number" value="1200">
     <p class="note"><b>Para qué:</b> proyecta el gasto mensual y anual repitiendo este tipo de carga. Sin este dato solo verías el costo de una carga.</p>
   </div>
@@ -596,7 +782,7 @@ tr.tot td{background:var(--soft);font-weight:700}
    <div class="al bad">🔴 <b>¿Por qué la tabla no muestra los +200 puntos?</b> Kia publica la ubicación de cada punto solo en su mapa oficial, que no permite copiar la lista. Aquí aparecen los sitios Kia con ubicación anunciada públicamente; para los demás usa el botón «Puntos de carga Kia EV». Si tienes la lista oficial (Excel o PDF), se puede cargar completa.</div>
    <div class="al info">ℹ️ <b>Red Kia completa:</b> Kia publica su mapa oficial con todos los puntos (rápidos e intermedios). Úsalo como fuente principal; esta tabla recoge los sitios que Kia ha anunciado públicamente.</div>
    <div class="al warn">🟡 <b>Estado «Confirmar»:</b> ciudades que Kia anunció en abril de 2026. Con 20 ultrarrápidas activas en septiembre, la mayoría ya debería operar; confirma en el mapa oficial antes de viajar.</div>
-   <div class="al warn">🟡 <b>Conectores:</b> los Kia eléctricos usan Tipo 2 en AC y CCS2 en carga rápida. Confirma en el mapa oficial el conector de cada punto.</div>
+   <div class="al warn">🟡 <b>Conectores:</b> según Kia Ecuador, los Kia eléctricos cargan en AC con Tipo 1 o Tipo 2 y en carga rápida DC con CCS1 o CCS2, según la versión. Revisa el puerto del auto y confirma en el mapa el conector de cada punto.</div>
   </div>
   <div class="concl"><b>Conclusión:</b> prioriza la red Kia (gratis para clientes Kia) y la carga en casa; usa las electrolineras de pago (≈ USD 0,25–0,29/kWh) solo cuando no haya un punto Kia en la ruta. Revisa el mapa antes de salir.</div>
  </div>
@@ -635,10 +821,18 @@ tr.tot td{background:var(--soft);font-weight:700}
   <div class="chips" id="objF"><button type="button" data-c="todas" class="on">Todas</button><button type="button" data-c="precio">Precio</button><button type="button" data-c="autonomia">Autonomía</button><button type="button" data-c="carga">Dónde cargar</button><button type="button" data-c="tiempo">Tiempo</button><button type="button" data-c="bateria">Batería</button><button type="button" data-c="luz">Planilla</button><button type="button" data-c="apagones">Apagones</button><button type="button" data-c="altura">Altura</button><button type="button" data-c="lluvia">Seguridad</button><button type="button" data-c="mantenimiento">Mantenimiento</button><button type="button" data-c="reventa">Reventa</button><button type="button" data-c="beneficios">Otros beneficios</button></div>
  </div>
  <div class="ogrid">
+  <div class="card obj" data-c="bateria"><h2>🔧 «¿Se puede reparar la batería? ¿Cuánto cuesta?»</h2>
+   <p class="say"><b>Respuesta corta:</b> Sí. La mayoría de fallas se reparan cambiando un componente o un módulo, no toda la batería. Y durante 8 años o 160.000 km, una falla de fabricación no le cuesta nada.</p>
+   <h3 class="oh">Argumentos</h3><ul><li>La batería está hecha de módulos; el taller Kia diagnostica y cambia solo lo que falla (BMS, contactores, sensores o un módulo).</li><li>Garantía Kia Ecuador de 8 años o 160.000 km para la batería de alto voltaje (Manual de garantía 2026).</li><li>La pérdida de capacidad promedio ronda 2 % por año: a los 8 años suele conservar más del 80 %.</li><li>Fuera de garantía, como referencia de EE. UU. para el EV6: módulos USD 3.000–8.500 y batería completa USD 10.000–15.000.</li></ul>
+   <div class="al info">🧭 <b>Muéstraselo:</b> pestaña Beneficios Kia (garantía) y Preguntas técnicas → «Reparación y precio de la batería».</div>
+   <div class="al warn">⚠️ <b>Ojo:</b> No des un precio en Ecuador sin cotización del concesionario. Un daño por choque no lo cubre la garantía: lo cubre el seguro.</div>
+   <div class="concl"><b>Conclusión:</b> la batería se repara por partes y está cubierta 8 años; el miedo al costo se responde con garantía, no con precios.</div>
+   <div class="ed" contenteditable="true" data-k="o_reparar" data-ph="✏️ Tu respuesta o caso real…"></div></div>
+  
   <div class="card obj" data-c="precio"><h2>💲 «Un eléctrico es mucho más caro que uno a gasolina.»</h2>
    <p class="say"><b>Respuesta corta:</b> El precio de compra es solo una parte. Lo que cuenta es cuánto pagas en todos los años que lo usas: energía y mantenimiento.</p>
-   <h3 class="oh">Argumentos</h3><ul><li>Un Kia EV2 parte de USD 22.999, en el rango de un SUV compacto a gasolina.</li><li>Cargado en casa, el km cuesta alrededor de 1 centavo; con gasolina Extra a USD 3,17 y 40 km/galón cuesta unos 8 centavos.</li><li>En 160.000 km la diferencia en energía y mantenimiento puede pasar de USD 10.000 (pestaña Calculadora → Proyección).</li><li>Los eléctricos tienen incentivos tributarios en Ecuador que reducen su precio de importación.</li></ul>
-   <div class="al info">🧭 <b>Muéstraselo:</b> Abre la Calculadora con los km/mes del cliente y muéstrale la tarjeta «Proyección a 160.000 km».</div>
+   <h3 class="oh">Argumentos</h3><ul><li>Un Kia EV2 parte de USD 22.999, en el rango de un SUV compacto a gasolina.</li><li>Cargado en casa, el km cuesta alrededor de 1 centavo; con gasolina Extra a USD 3,12 y 40 km/galón cuesta unos 8 centavos.</li><li>En 160.000 km la diferencia en energía y mantenimiento puede pasar de USD 10.000 (pestaña Calculadora → Proyección).</li><li>Los eléctricos tienen incentivos tributarios en Ecuador que reducen su precio de importación.</li></ul>
+   <div class="al info">🧭 <b>Muéstraselo:</b> abre «Su auto vs Kia» con los km del cliente: gasto mensual, cuota + energía y costo total a 160.000 km.</div>
    <div class="al warn">⚠️ <b>Ojo:</b> No prometas un ahorro fijo: depende de sus km, tarifa y dónde cargue. Calcúlalo con sus datos.</div>
    <div class="concl"><b>Conclusión:</b> el eléctrico cuesta más al comprarlo y menos cada mes; con los km del cliente se ve en cuánto tiempo se compensa.</div>
    <div class="ed" contenteditable="true" data-k="o_precio" data-ph="✏️ Tu respuesta o caso real…"></div></div>
@@ -1226,6 +1420,207 @@ $("objF").onclick=e=>{const b=e.target.closest("button");if(!b)return;$("objF").
  const c=b.dataset.c;document.querySelectorAll(".obj").forEach(o=>o.classList.toggle("hide",c!=="todas"&&o.dataset.c!==c))};
 
 calc();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* ===== Área comercial y técnica (v2, dic-2026) ===== */
+{
+const g=i=>document.getElementById(i);
+const f0=v=>Math.round(v).toLocaleString("es-EC");
+const f2=v=>v.toLocaleString("es-EC",{minimumFractionDigits:2,maximumFractionDigits:2});
+const u0=v=>"USD "+f0(v), u2=v=>"USD "+f2(v);
+const escH=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=(id,d)=>{const v=parseFloat(g(id).value);return isFinite(v)?v:d};
+
+/* ---- datos ---- */
+const GASP=3.12, TVE=0.05;
+// [nombre, km/galón real sugerido, mantenimiento 160.000 km (cotizador Kia) o null, verificado]
+const GAS=[["Kia Sonet 1.5 IVT",47.0,4761.93,1],["Kia Sportage 2.0 AT",39.3,7481.35,1],["Kia Picanto 1.2",45,4525.70,0],["Kia Soluto 1.4",45,4686.81,0],["Kia Rio 1.4",44,4626.02,0],["Kia Seltos 1.5 IVT",42,6248.40,0],["Kia Sorento 3.5",28,7806.53,0],["Kia Carnival 3.5",27,8475.96,0],
+ ["Auto pequeño o sedán (otra marca)",45,4686.81,0],["SUV compacto (otra marca)",40,6248.40,0],["SUV mediano (otra marca)",33,7481.35,0],["SUV grande o camioneta (otra marca)",25,7806.53,0]];
+// mantenimiento 160.000 km de los eléctricos (cotizador Kia, con IVA)
+const MEV={EV2:3716.57,EV3:4247.21,EV4:4247.21,EV5:4269.17,EV6:4770.53,EV9:4134.33,PV5:4584.81};
+const MASA={EV2:1650,EV3:1850,EV4:1800,EV5:2150,EV6:2150,EV9:2650,PV5:2100};
+const realKm=i=>K[i][3]*K[i][10];
+const consRed=i=>K[i][2]/realKm(i)/0.88; // kWh de la red por km
+const kName=i=>`Kia ${K[i][0]} ${K[i][1]}`;
+const fillSel=(el,arr,lab,def)=>{el.innerHTML=arr.map((x,i)=>`<option value="${i}">${escH(lab(x,i))}</option>`).join("");if(def!=null)el.value=def};
+
+/* ---- navegación ---- */
+function ir(id,mode){const b=document.querySelector(mode?`.tabs button[data-tab="${id}"][data-mode="${mode}"]`:`.tabs button[data-tab="${id}"]`);if(b)b.click()}
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>{ir(b.dataset.go,b.dataset.mode);if(b.dataset.scroll)setTimeout(()=>g(b.dataset.scroll).scrollIntoView({behavior:"smooth"}),60)}));
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{try{history.replaceState(null,"","#"+b.dataset.tab+(b.dataset.mode==="kia"?"-kia":""))}catch(e){}}));
+
+/* ---- inicio: datos ---- */
+g("datosApp").innerHTML=[["Datos al","2-dic-2026"],["Gasolina Extra / Ecopaís","USD 3,12 por galón (12-nov al 11-dic-2026)"],["Tarifa VE (ARCERNNR)","Valle 0,05 · media 0,08 · punta 0,10 USD/kWh"],["Autonomía real","85 % de la declarada (EV2: 65 %, ver nota)"],["Pérdidas de carga","AC 12 % · DC 7 %"],["Red Kia","20 ultrarrápidas y más de 200 puntos, sin costo para clientes Kia"],["Garantía de batería Kia","8 años o 160.000 km"],["Mantenimiento","Cotizador Kia: 16 visitas a 160.000 km, IVA 15 %"]]
+ .map(d=>`<div><span>${d[0]}</span><b>${d[1]}</b></div>`).join("");
+
+/* ---- MI CASO ---- */
+fillSel(g("cAuto"),GAS,x=>x[0]+` (≈ ${x[1]} km/gal)`,9);
+const KI=n=>K.findIndex(k=>`${k[0]} ${k[1]}`===n);
+const C_EV2=KI("EV2 Light"),C_EV3=KI("EV3 Standard Range"),C_EV3L=KI("EV3 Long Range"),C_EV4L=KI("EV4 Wave Plus"),C_EV5=KI("EV5 Air 2WD"),C_EV5W=KI("EV5 Wave 4WD"),C_EV6=KI("EV6 GT-Line 4WD"),C_EV9=KI("EV9 GT-Line 4WD 7 pasajeros"),C_PV5C=KI("PV5 Cargo");
+let caso=null;
+function miCaso(){
+ const km=num("cKm",60),dias=num("cDias",26),duerme=+g("cDuerme").value,viajes=+g("cViajes").value,vkm=num("cViajeKm",200),pax=g("cPax").value,pres=+g("cPres").value,auto=GAS[+g("cAuto").value];
+ const why=[];let rec=null,hev=null,alt="";
+ if(pax==="c"){rec=C_PV5C;why.push("Uso de carga o negocio: van eléctrica con 4.420 L de volumen y 790 kg de carga útil.")}
+ else if(duerme===0){hev=pax==="7"?"Kia Carnival HEV":pres===1?"Kia Niro HEV":"Kia Sportage HEV";why.push("No tiene dónde cargar de noche: un eléctrico dependería solo de electrolineras.","El híbrido (HEV) ahorra combustible sin cambiar sus hábitos y no se enchufa.");alt="Si puede cargar en su trabajo o en la red Kia cerca de casa, un Kia EV2 o EV3 también funciona."}
+ else if(pax==="7"){if(pres===3){rec=C_EV9;why.push("7 plazas y presupuesto alto: Kia EV9, 505 km WLTP y carga 10–80 % en 24 min.")}else{hev="Kia Sorento HEV";why.push("Para 7 plazas con presupuesto medio, el híbrido es la opción de la gama.");alt="Kia Carnival HEV si prioriza espacio."}}
+ else{rec=pres===1?C_EV2:pres===2?C_EV3:C_EV5W;
+  why.push(pres===1?"Entra en su presupuesto: el eléctrico Kia de entrada.":pres===2?"Equilibrio entre precio, espacio y autonomía (436 km WLTP con 58,3 kWh).":"SUV amplio con la batería más grande del EV5 (88,1 kWh).");
+  alt=pres===1?"Si viaja seguido, considere el Kia EV3.":pres===2?"Si quiere más espacio, el Kia EV5 Air.":"Si busca desempeño y carga en 18 min, el Kia EV6."}
+ if(rec!=null&&!hev){
+  if(km>realKm(rec)*0.75){const up=[C_EV3L,C_EV4L].find(i=>i>=0&&realKm(i)*0.75>=km);if(up!=null){why.push(`Recorre ${km} km al día: conviene más batería para no cargar todos los días.`);rec=up}else{hev="Kia Sportage HEV";why.push(`Con ${km} km diarios, ningún eléctrico cubre el día con margen: el híbrido es más práctico.`)}}
+  if(!hev&&viajes>0&&vkm>realKm(rec)*0.8){if(viajes===3&&rec!==C_EV3L&&rec!==C_EV4L&&pres>1){rec=realKm(C_EV4L)>realKm(C_EV3L)?C_EV4L:C_EV3L;why.push(`Viaja seguido ${vkm} km: la batería de 81,4 kWh lo hace sin parar en la mayoría de rutas.`)}else why.push(`Para su viaje de ${vkm} km necesitará una parada de 20–30 min en la red Kia (gratis para clientes Kia).`)}
+  if(!hev)why.push(`Autonomía real estimada: ${f0(realKm(rec))} km por carga; su día usa el ${Math.round(km/realKm(rec)*100)} %.`)}
+ const kmMes=km*dias,gasMes=kmMes/auto[1]*GASP;
+ let h=`<div class="rtag">${hev?"Recomendado: híbrido":"Recomendado: eléctrico"}</div><div class="rname">${escH(hev||kName(rec))}</div><ul>${why.map(w=>`<li>${escH(w)}</li>`).join("")}</ul>`;
+ if(alt)h+=`<p class="sm"><b>Alternativa:</b> ${escH(alt)}</p>`;
+ if(!hev){const share=duerme===1?0.9:0.75,luz=kmMes*consRed(rec)*(share*TVE+(1-share)*0.25),ah=gasMes-luz;
+  caso={km,dias,auto:+g("cAuto").value,kia:rec};
+  h+=`<div class="kpis"><div class="kpi"><div class="l">Gasolina hoy al mes</div><div class="v">${u0(gasMes)}</div></div><div class="kpi"><div class="l">Luz con el Kia al mes</div><div class="v">${u0(luz)}</div></div><div class="kpi main"><div class="l">Ahorro al mes</div><div class="v">${u0(ah)}</div></div><div class="kpi main"><div class="l">Ahorro al año</div><div class="v">${u0(ah*12)}</div></div></div>
+  <p class="sm">${f0(kmMes)} km al mes · ${escH(auto[0])} a ${auto[1]} km/gal y USD 3,12 · ${Math.round(share*100)} % de carga en casa con tarifa VE y el resto en electrolinera comercial (USD 0,25).</p>
+  <div class="btns"><button class="btn pri" id="cGo" type="button">Ver cuota y costo total →</button><button class="btn" id="cSend" type="button">Enviar resumen</button></div>`}
+ else{caso=null;h+=`<div class="al info">Gasto actual en gasolina: <b>${u0(gasMes)}</b> al mes (${f0(kmMes)} km). Calcula el ahorro del híbrido con el rendimiento de su ficha técnica.</div>`}
+ g("cRes").innerHTML=h;
+ const go=g("cGo");if(go){go.onclick=()=>pasarCaso(false);g("cSend").onclick=()=>pasarCaso(true)}
+}
+function pasarCaso(res){if(!caso)return;g("aKm").value=caso.km;g("aDias").value=caso.dias;g("aAuto").value=caso.auto;autoGas();g("aKia").value=caso.kia;kiaSel();ahorro();ir("pAhorro");if(res)setTimeout(()=>g("resumenCli").scrollIntoView({behavior:"smooth"}),80)}
+["cKm","cDias","cDuerme","cViajes","cViajeKm","cPax","cPres","cAuto"].forEach(id=>g(id).addEventListener("input",miCaso));
+
+/* ---- SU AUTO FRENTE A UN KIA ---- */
+fillSel(g("aAuto"),GAS,x=>x[0],9);
+fillSel(g("aKia"),K,(k)=>`Kia ${k[0]} ${k[1]} · ${k[2]} kWh`,0);
+function autoGas(){const a=GAS[+g("aAuto").value];g("aKmgal").value=a[1];g("aMG").value=a[2]!=null?a[2]:"";g("aMG").placeholder=a[2]!=null?"":"ingresa el valor";}
+function kiaSel(){const k=K[+g("aKia").value];g("aPKia").value=k[9]||"";g("aPKia").placeholder=k[9]?"":"consulta el precio";g("aME").value=MEV[k[0]]||""}
+g("aAuto").addEventListener("change",()=>{autoGas();ahorro()});g("aKia").addEventListener("change",()=>{kiaSel();ahorro()});
+let txtManual=false;g("aTxt").addEventListener("input",()=>{txtManual=true;wa()});
+["aAse","aTel"].forEach(id=>{try{const v=localStorage.getItem("ve_"+id);if(v)g(id).value=v}catch(e){}g(id).addEventListener("input",()=>{try{localStorage.setItem("ve_"+id,g(id).value)}catch(e){}txtManual=false;ahorro()})});
+const cuota=(P,tasa,n)=>{const r=tasa/1200;return n<=0?0:r?P*r/(1-(1+r)**-n):P/n};
+const hbar=(lab,v,max,cls,txt)=>`<div class="hb"><span class="hl">${lab}</span><span class="ht"><i class="${cls}" style="width:${Math.max(1,v/max*100).toFixed(1)}%"></i></span><b>${txt}</b></div>`;
+let A=null;
+function ahorro(){
+ const ki=+g("aKia").value,k=K[ki],auto=GAS[+g("aAuto").value];
+ const kmgal=num("aKmgal",40),gal=num("aGal",GASP),km=num("aKm",60),dias=num("aDias",26),tar=num("aTar",TVE),casa=Math.min(100,Math.max(0,num("aCasa",90)))/100,fuera=num("aFuera",0.25);
+ const kmMes=km*dias,cons=consRed(ki),pkwh=casa*tar+(1-casa)*fuera;
+ const gasMes=kmMes/kmgal*gal,luzMes=kmMes*cons*pkwh,ah=gasMes-luzMes;
+ g("aKpis").innerHTML=`<div class="kpi"><div class="l">Gasolina al mes</div><div class="v">${u0(gasMes)}</div></div><div class="kpi"><div class="l">Luz al mes (Kia)</div><div class="v">${u0(luzMes)}</div></div><div class="kpi main"><div class="l">Ahorro al mes</div><div class="v">${u0(ah)}</div></div><div class="kpi main"><div class="l">Ahorro al año</div><div class="v">${u0(ah*12)}</div></div>`;
+ const mx=Math.max(gasMes,luzMes);
+ g("aBars").innerHTML=hbar(escH(auto[0]),gasMes,mx,"g",u0(gasMes))+hbar(escH(kName(ki)),luzMes,mx,"e",u0(luzMes));
+ g("aMsg").innerHTML=`<p class="sm">${f0(kmMes)} km al mes. Gasolina: ${f0(kmMes)} ÷ ${kmgal} km/gal × USD ${f2(gal)} = ${u2(gasMes)}. Luz: ${f0(kmMes)} km × ${f2(cons*100)} kWh/100 km ÷ 100 × USD ${f2(pkwh)} promedio = ${u2(luzMes)}. Por cada USD 1 de gasolina paga ≈ ${Math.round(luzMes/gasMes*100)} centavos de luz.</p>`;
+ // cuota
+ const pk=num("aPKia",0),pg=num("aPGas",0),ent=num("aEnt",30)/100,n=num("aPlazo",60),t=num("aTasa",15);
+ if(pk>0&&pg>0){const ck=cuota(pk*(1-ent),t,n),cg=cuota(pg*(1-ent),t,n),tk=ck+luzMes,tg=cg+gasMes,m2=Math.max(tk,tg);
+  g("aCuota").innerHTML=hbar("Gasolina: cuota + combustible",tg,m2,"g",u0(tg))+hbar("Kia: cuota + luz",tk,m2,"e",u0(tk))+
+  `<p class="sm">Cuotas: Kia ${u2(ck)} · gasolina ${u2(cg)} (entrada ${Math.round(ent*100)} %, ${n} meses, ${t} % anual).</p>`+
+  (tk<=tg?`<div class="al ok">Con el Kia paga <b>${u0(tg-tk)} menos al mes</b>, sumando cuota y energía: el ahorro en gasolina cubre la diferencia de precio.</div>`
+  :`<div class="al info">El ahorro en energía (${u0(ah)}) cubre el <b>${Math.round(Math.min(1,ah/Math.max(1,ck-cg))*100)} %</b> de la diferencia de cuota (${u0(ck-cg)}). Al terminar el crédito, el ahorro completo queda para el cliente.</div>`)}
+ else g("aCuota").innerHTML=`<p class="sm">Ingresa los dos precios para comparar la cuota mensual.</p>`;
+ // costo total 160.000 km
+ const mg=num("aMG",0),me=num("aME",0),anios=160000/Math.max(1,kmMes*12),mat=num("aMat",0);
+ const eG=160000/kmgal*gal,eE=160000*cons*pkwh,matG=mat*anios,matE=10*anios;
+ const TG=[pg,eG,mg,matG],TE=[pk,eE,me,matE],sG=TG.reduce((a,b)=>a+b,0),sE=TE.reduce((a,b)=>a+b,0),mm=Math.max(sG,sE);
+ const seg=(arr,s)=>`<span class="stk">${arr.map((v,i)=>v>0?`<i class="s${i}" style="width:${(v/mm*100).toFixed(2)}%" title="${["Precio","Energía","Mantenimiento","Matrícula"][i]}: ${u0(v)}"></i>`:"").join("")}</span><b>${u0(s)}</b>`;
+ g("aTco").innerHTML=`<div class="hb"><span class="hl">Gasolina</span>${seg(TG,sG)}</div><div class="hb"><span class="hl">Kia eléctrico</span>${seg(TE,sE)}</div>
+ <div class="leg"><span><i class="s0"></i>Precio</span><span><i class="s1"></i>Energía</span><span><i class="s2"></i>Mantenimiento</span><span><i class="s3"></i>Matrícula</span></div>
+ <div class="tscroll"><table><tr><th></th><th class="r">Gasolina</th><th class="r">Kia</th></tr>${["Precio de compra","Energía 160.000 km","Mantenimiento 160.000 km","Matrícula e impuestos"].map((l,i)=>`<tr><td>${l}</td><td class="r">${u0(TG[i])}</td><td class="r">${u0(TE[i])}</td></tr>`).join("")}<tr><th>Total</th><th class="r">${u0(sG)}</th><th class="r">${u0(sE)}</th></tr></table></div>
+ <div class="al ${sE<=sG?"ok":"info"}">${sE<=sG?`En 160.000 km (≈ ${f2(anios)} años a este ritmo) el Kia cuesta <b>${u0(sG-sE)} menos</b> en total.`:`En 160.000 km el Kia cuesta ${u0(sE-sG)} más en total; el ahorro mensual de ${u0(ah)} sigue siendo su mejor argumento.`}${!mg?" Falta el mantenimiento del auto a gasolina.":""}${!pk?" Falta el precio del Kia.":""}</div>`;
+ A={km,dias,kmMes,auto:auto[0],kia:kName(ki),gasMes,luzMes,ah,mg,me,ki,ai:+g("aAuto").value,kmgal};
+ if(!txtManual)g("aTxt").value=mensaje();wa();
+}
+function mensaje(){const a=A,ase=g("aAse").value.trim(),tel=g("aTel").value.trim();
+ return `Hola${ase?", soy "+ase+", asesor Kia":""}. Este es su caso:
+• Recorre ${a.km} km al día (${f0(a.kmMes)} km al mes).
+• Hoy con su ${a.auto}: ≈ ${u0(a.gasMes)} al mes en gasolina.
+• Con un ${a.kia}: ≈ ${u0(a.luzMes)} al mes en luz, cargando en casa.
+• Ahorro: ≈ ${u0(a.ah)} al mes y ${u0(a.ah*12)} al año.${a.mg&&a.me?`
+• Mantenimiento hasta 160.000 km: ${u0(a.mg)} frente a ${u0(a.me)}.`:""}
+• Carga gratis en la red Kia y garantía de batería de 8 años o 160.000 km.
+Valores referenciales, calculados con la calculadora MF Motor Insight.${tel?" Llámeme o escríbame al "+tel+".":""}`}
+function enlace(){const a=A;const q=new URLSearchParams({km:a.km,d:a.dias,a:a.ai,k:a.ki,g:a.kmgal});return location.origin+location.pathname+"?"+q.toString()+"#pAhorro"}
+let qrObj=null;
+function wa(){g("aWa").href="https://wa.me/?text="+encodeURIComponent(g("aTxt").value);
+ const url=enlace();if(window.QRCode){try{if(!qrObj)qrObj=new QRCode(g("aQr"),{text:url,width:148,height:148,correctLevel:QRCode.CorrectLevel.M});else qrObj.makeCode(url)}catch(e){}}else g("aQr").innerHTML='<p class="sm">El código QR aparece cuando hay conexión a internet.</p>'}
+const copiar=(t,b)=>{const ok=()=>{const o=b.textContent;b.textContent="¡Copiado!";setTimeout(()=>b.textContent=o,1400)};
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok).catch(()=>{});else{const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){}ta.remove()}};
+g("aCopy").onclick=()=>copiar(g("aTxt").value,g("aCopy"));g("aLink").onclick=()=>copiar(enlace(),g("aLink"));
+["aKmgal","aGal","aKm","aDias","aTar","aCasa","aFuera","aPKia","aPGas","aEnt","aPlazo","aTasa","aMG","aME","aMat"].forEach(id=>g(id).addEventListener("input",()=>{txtManual=false;ahorro()}));
+
+/* ---- COMPETENCIA ---- */
+// [modelo, ventas ene–sep 2026, precio desde, publicado, WLTP km, oficial, Kia a ofrecer, argumento]
+const CP=[["BYD Yuan Pro",2003,25990,"380 km NEDC",323,0,"Kia EV3 58,3 kWh","El EV3 homologa 436 km WLTP: ≈ 35 % más km reales. Carga DC de hasta 101 kW y red Kia gratuita."],
+ ["BYD Seagull",930,18990,"300–400 km CLTC",328,0,"Kia EV2","El EV2 (317 km WLTP) es un SUV con batería de 42,2 kWh, carga DC de hasta 115 kW y 49 talleres Kia especializados."],
+ ["Chevrolet Spark EUV",869,21499,"360 km NEDC",298,1,"Kia EV2","El EV2 recorre más en WLTP (317 frente a 298 km) y carga en DC más rápido (115 frente a 70 kW)."],
+ ["Kia EV2",479,22999,"450 km Kia Ecuador",317,1,"—","WLTP europeo de la batería de 42,2 kWh. Explica al cliente la diferencia con el dato local."],
+ ["Geely EX2",444,null,"395 km NEDC",325,1,"Kia EV2","Autonomía similar; Kia suma red de carga propia gratuita, 49 talleres y 8 años de garantía de batería."],
+ ["Kia EV5",405,43999,"500 km Kia Ecuador",400,1,"—","WLTP de la versión china de 64,2 kWh; la de 88,1 kWh homologa 555 km."],
+ ["JAC E30X",379,17990,"hasta 400 km",293,1,"Kia EV2","El EV2 recorre ≈ 8 % más km en WLTP y carga en DC casi al doble de potencia."],
+ ["GAC Aion UT",334,null,"400 km NEDC",340,0,"Kia EV2 / EV3","Compara en WLTP; el EV3 llega a 436 km y la red Kia carga sin costo."],
+ ["Chevrolet Captiva EV",315,null,"510 km CLTC",418,0,"Kia EV3 / EV5","CLTC es más optimista: ≈ 418 km WLTP. El EV3 58,3 kWh hace 436 km y el EV5 88,1 kWh 555 km WLTP."],
+ ["Dongfeng Vigo",300,null,"470 km CLTC",385,0,"Kia EV3","El EV3 homologa 436 km WLTP y carga DC de 101–128 kW."]];
+fillSel(g("cpSel"),CP.filter(c=>!c[0].startsWith("Kia")),c=>c[0],0);
+const CPR=CP.filter(c=>!c[0].startsWith("Kia"));
+function comp(){const c=CPR[+g("cpSel").value];
+ g("cpCard").innerHTML=`<div class="vs"><div><span>${escH(c[0])}</span><b>≈ ${c[4]} km</b><small>WLTP${c[5]?" oficial":" estimado"} · publica ${escH(c[3])}${c[2]?" · desde USD "+f0(c[2]):""}</small></div><div class="vsk"><span>Ofrece</span><b>${escH(c[6])}</b><small>Red Kia gratis · 49 talleres · 8 años de garantía de batería</small></div></div><div class="al ok"><b>Qué decir:</b> ${escH(c[7])}</div>`}
+g("cpSel").addEventListener("change",comp);
+const mxW=Math.max(...CP.map(c=>c[4]));
+g("cpTab").innerHTML=`<tr><th>Modelo</th><th class="r">Ventas</th><th class="r">Desde</th><th>Publicado</th><th>WLTP</th></tr>`+CP.map(c=>`<tr class="${c[0].startsWith("Kia")?"kr":""}"><td><b>${escH(c[0])}</b></td><td class="r">${f0(c[1])}</td><td class="r">${c[2]?f0(c[2]):"consultar"}</td><td>${escH(c[3])}</td><td><div class="wl"><i style="width:${(c[4]/mxW*100).toFixed(0)}%" class="${c[5]?"o":"e"}"></i><span>${c[5]?"":"≈ "}${c[4]} km</span></div></td></tr>`).join("");
+
+/* ---- VIAJE ---- */
+const ALT={"Quito":2850,"Guayaquil":5,"Cuenca":2560,"Ibarra":2220,"Otavalo":2530,"Baños":1820,"Ambato":2580,"Latacunga":2800,"Riobamba":2750,"Santo Domingo":550,"Quevedo":75,"Esmeraldas":15,"Quinindé":90,"Tonsupa":10,"Portoviejo":50,"Manta":6,"Progreso":50,"Salinas":5,"Santa Elena":30,"Montañita":5,"Naranjal":20,"Machala":6,"Jipijapa":350,"Molleturo":2600,"Tres Cruces (El Cajas)":4160,"Alóag":2900,"Cajas (Pichincha–Imbabura)":3100,"Alausí (alto de la vía)":3300,"Cañar":3100,"Oña":2300,"Saraguro":2500,"Loja":2060};
+// rutas: origen → [[ciudad, km acumulado], …]
+const RUT=[["Quito",[["Alóag",40],["Santo Domingo",135],["Quevedo",240],["Guayaquil",420]]],["Quito",[["Latacunga",90],["Ambato",140],["Riobamba",200],["Alausí (alto de la vía)",280],["Cañar",380],["Cuenca",450]]],
+ ["Quito",[["Cajas (Pichincha–Imbabura)",60],["Otavalo",95],["Ibarra",115]]],["Quito",[["Latacunga",90],["Ambato",140],["Baños",180]]],["Quito",[["Alóag",40],["Santo Domingo",135],["Quinindé",220],["Esmeraldas",315]]],
+ ["Quito",[["Alóag",40],["Santo Domingo",135],["Quinindé",220],["Tonsupa",335]]],["Quito",[["Alóag",40],["Santo Domingo",135],["Portoviejo",360],["Manta",400]]],
+ ["Guayaquil",[["Progreso",70],["Salinas",140]]],["Guayaquil",[["Santa Elena",120],["Montañita",180]]],["Guayaquil",[["Molleturo",130],["Tres Cruces (El Cajas)",160],["Cuenca",195]]],
+ ["Guayaquil",[["Naranjal",90],["Machala",190]]],["Guayaquil",[["Jipijapa",140],["Manta",195]]],["Cuenca",[["Oña",105],["Saraguro",140],["Loja",205]]]];
+const RT=[];RUT.forEach(([o,p])=>{const tot=p[p.length-1][1];RT.push({o,d:p[p.length-1][0],pts:[[o,0],...p]});const inv=[...p.slice(0,-1).reverse().map(x=>[x[0],tot-x[1]]),[o,tot]];RT.push({o:p[p.length-1][0],d:o,pts:[[p[p.length-1][0],0],...inv]})});
+const ORIG=[...new Set(RT.map(r=>r.o))].sort();
+fillSel(g("vO"),ORIG,x=>x,ORIG.indexOf("Quito"));
+const EVK=K.map((k,i)=>i).filter(i=>MASA[K[i][0]]);
+fillSel(g("vK"),EVK,i=>kName(i)+` · ${K[i][2]} kWh`,EVK.indexOf(C_EV3>=0?C_EV3:0));
+function destinos(){const o=ORIG[+g("vO").value];const ds=RT.filter(r=>r.o===o);g("vD").innerHTML=ds.map(r=>`<option value="${RT.indexOf(r)}">${escH(r.d)} (≈ ${r.pts[r.pts.length-1][1]} km)</option>`).join("")}
+const ptsCiudad=c=>{try{return [...PTS,...PAY].filter(p=>p[2]===c).length}catch(e){return 0}};
+function viaje(){const r=RT[+g("vD").value];if(!r)return;const ki=EVK[+g("vK").value],k=K[ki],bat=k[2],m=MASA[k[0]]+150;
+ const cons=k[2]/realKm(ki)*num("vV",1)/1; const s0=Math.min(100,num("vS",100))/100,smin=Math.max(5,num("vL",15))/100;
+ let soc=s0;const rows=[],prof=[[0,ALT[r.pts[0][0]],soc]];let stops=0;
+ for(let i=1;i<r.pts.length;i++){const [c,kmA]=r.pts[i],[cp,kmP]=r.pts[i-1];const dkm=kmA-kmP,dh=ALT[c]-ALT[cp];
+  let e=dkm*cons+(dh>0?m*9.81*dh/3.6e6/0.85:-0.5*m*9.81*(-dh)/3.6e6);e=Math.max(e,dkm*cons*0.25);
+  let nota="";if(soc-e/bat<smin){nota=`Cargar en ${cp} hasta 80 % (${ptsCiudad(cp)?"hay puntos en la app":"confirma un punto en la ruta"})`;soc=Math.max(soc,0.8);stops++;prof[prof.length-1][2]=soc}
+  soc-=e/bat;rows.push([cp,c,dkm,dh,e,soc,nota]);prof.push([kmA,ALT[c],soc])}
+ const tot=r.pts[r.pts.length-1][1];
+ // perfil
+ const W=560,H=190,x=v=>30+v/tot*(W-40),ya=a=>H-26-a/4200*(H-60),ys=s=>H-26-s*(H-60);
+ const area=`M${x(0)},${H-26} `+prof.map(p=>`L${x(p[0]).toFixed(1)},${ya(p[1]).toFixed(1)}`).join(" ")+` L${x(tot)},${H-26} Z`;
+ const socL=prof.map((p,i)=>`${i?"L":"M"}${x(p[0]).toFixed(1)},${ys(Math.max(0,p[2])).toFixed(1)}`).join(" ");
+ const svgP=`<svg viewBox="0 0 ${W} ${H}" class="prof" role="img" aria-label="Perfil de altura y batería"><path d="${area}" class="pa"/><path d="${socL}" class="ps"/>${prof.map(p=>`<circle cx="${x(p[0]).toFixed(1)}" cy="${ys(Math.max(0,p[2])).toFixed(1)}" r="3.5" class="pd"/>`).join("")}<text x="${x(0)}" y="${H-8}" class="pt">${escH(r.o)}</text><text x="${x(tot)}" y="${H-8}" text-anchor="end" class="pt">${escH(r.d)}</text><text x="34" y="16" class="pt">— batería (%)   ▲ altura del terreno</text></svg>`;
+ const llega=soc;
+ g("vRes").innerHTML=`<h2>${escH(r.o)} → ${escH(r.d)} · ≈ ${tot} km</h2>
+ <div class="kpis"><div class="kpi ${stops?"":"main"}"><div class="l">Paradas de carga</div><div class="v">${stops?stops:"Ninguna"}</div></div><div class="kpi"><div class="l">Llega con</div><div class="v">${Math.round(llega*100)} %</div></div><div class="kpi"><div class="l">Desnivel</div><div class="v">${ALT[r.d]-ALT[r.o]>0?"+":""}${f0(ALT[r.d]-ALT[r.o])} m</div></div></div>
+ ${svgP}
+ <div class="tscroll"><table><tr><th>Tramo</th><th class="r">km</th><th class="r">Desnivel</th><th class="r">kWh</th><th class="r">Llega con</th><th>Nota</th></tr>${rows.map(t=>`<tr><td>${escH(t[0])} → ${escH(t[1])}</td><td class="r">${t[2]}</td><td class="r">${t[3]>0?"+":""}${f0(t[3])} m</td><td class="r">${f2(t[4])}</td><td class="r">${Math.round(t[5]*100)} %</td><td>${escH(t[6])}</td></tr>`).join("")}</table></div>
+ <div class="al ${stops?"warn":"ok"}">${stops?`Necesita ${stops} parada${stops>1?"s":""}: de 10–20 % a 80 % toma 20–40 min según el cargador. Revisa los puntos en la pestaña Puntos de carga.`:`Llega sin cargar con ${Math.round(llega*100)} % de batería.`} ${ALT[r.d]<ALT[r.o]-1000?"Bajar a la Costa recupera energía con el freno regenerativo.":ALT[r.d]>ALT[r.o]+1000?"Subir a la Sierra consume más: sal con la batería llena.":""}</div>
+ <p class="sm">Masa aprox. ${f0(m)} kg con 2 personas · consumo plano ${f2(cons*100)} kWh/100 km. Distancias y alturas aproximadas; el resultado es referencial.</p>`}
+g("vO").addEventListener("change",()=>{destinos();viaje()});["vD","vK","vS","vL","vV"].forEach(id=>g(id).addEventListener("input",viaje));
+
+/* ---- PREGUNTAS TÉCNICAS ---- */
+const FAQ=[{"t": "Corriente alterna y continua", "q": [["¿Puedo cargar en un tomacorriente normal de 120 V?", "Sí, con el cargador portátil y un circuito en buen estado, pero es muy lento (≈ 1,4–1,9 kW): unas 30 horas para 50 kWh. Úsalo solo de emergencia; lo recomendado es 220 V."], ["¿Qué voltaje tiene una casa en Ecuador?", "La mayoría tiene 120 V entre fase y neutro y 220–240 V entre dos fases, a 60 Hz. Un wallbox necesita la línea de 220 V y un circuito exclusivo."], ["¿Por qué el motor usa AC si la batería es DC?", "El motor de imanes permanentes necesita AC trifásica para crear el campo que gira. El inversor la fabrica y, al variar la frecuencia, controla la velocidad y la fuerza."]]}, {"t": "El vehículo eléctrico", "q": [["¿Necesita cambio de aceite?", "No tiene aceite de motor ni filtros de combustible. Sí lleva fluido del reductor, refrigerante del sistema eléctrico y líquido de frenos, que se cambian según el plan Kia."], ["¿Tiene caja de cambios o embrague?", "No. Usa un reductor de una sola marcha; la reversa se logra invirtiendo el giro del motor."], ["¿No contamina igual por la electricidad?", "En Ecuador la mayor parte de la electricidad es hidroeléctrica, así que las emisiones por km son muy bajas. Además, no emite gases en la ciudad."], ["¿Hace ruido? ¿Los peatones lo oyen?", "Es casi silencioso. A baja velocidad emite un sonido de advertencia para peatones (sistema VESS en Kia)."]]}, {"t": "Energía y potencia", "q": [["Mi auto tiene motor de 150 kW, ¿por qué no carga a 150 kW?", "Son cosas distintas. Los kW del motor son la fuerza para mover el auto; los kW de carga dependen del cargador y de lo que acepta la batería."], ["¿Cuánta energía tiene un galón de gasolina?", "≈ 33,7 kWh (valor de referencia de la EPA de EE. UU.). Pero el motor a combustión solo aprovecha ≈ 25–30 %; por eso el eléctrico gasta unas 3 veces menos energía."]]}, {"t": "Componentes e ICCU", "q": [["¿Qué pasa si se descarga la batería de 12 V?", "El auto no se energiza aunque la batería grande esté llena. Se auxilia con cables en los puntos que indica el manual; después hay que revisar la batería de 12 V y el DC-DC (ICCU)."], ["¿Tiene alternador?", "No. El convertidor DC-DC (dentro del ICCU en E-GMP) carga la batería de 12 V desde la batería de alto voltaje."], ["¿El auto trae cargador portátil?", "Depende de la versión; Kia menciona el cable de carga a bordo en varios modelos. Confirma el equipamiento de la versión antes de ofrecerlo."], ["¿Qué es el V2L?", "Vehicle to Load: sacar energía del auto a 220 V para conectar aparatos (hasta ≈ 3,6 kW, según modelo). EV3, EV5, EV6 y EV9 lo tienen en sus versiones equipadas."]]}, {"t": "Motor eléctrico", "q": [["¿Cuánto dura un motor eléctrico?", "Tiene pocas piezas móviles (rotor y rodamientos) y está diseñado para la vida útil del auto. Lo cubre la garantía Kia."], ["¿Por qué acelera tan rápido?", "El par máximo está disponible desde 0 rpm: no hay que esperar a que suban las revoluciones ni cambiar de marcha."], ["¿El motor necesita mantenimiento?", "No como un motor a combustión. Se revisan el refrigerante, el fluido del reductor y las conexiones en los mantenimientos programados."]]}, {"t": "Química de la batería", "q": [["¿Cuál dura más, LFP o NMC?", "LFP soporta más ciclos, pero las dos tienen la misma garantía Kia en Ecuador: 8 años o 160.000 km."], ["¿Se recicla la batería?", "Sí. Una batería cansada puede tener una «segunda vida» como almacenamiento y luego se reciclan litio, níquel, cobalto y cobre con gestores autorizados."], ["¿Por qué Kia no usa LFP en todos?", "Por autonomía y peso: NMC da más km con menos kilos. Kia usa LFP donde el costo y el uso lo justifican (EV5 fabricado en China, EV2 de entrada)."], ["¿La batería Blade de BYD es mejor?", "Es una LFP con celdas largas y planas: tiene las ventajas de LFP. El Kia EV5 fabricado en China también usa celdas LFP de BYD."]]}, {"t": "Recomendar química", "q": [["Si cargo una NMC al 100 %, ¿se daña?", "No de inmediato. Envejece más si pasa días al 100 %. Para un viaje está bien: carga al 100 % y sal pronto."], ["¿Qué pasa con el calor de la Costa?", "El calor acelera el envejecimiento. La gestión térmica de Kia enfría la batería; ayuda estacionar a la sombra y no encadenar cargas rápidas."]]}, {"t": "Alto voltaje", "q": [["¿Me puede dar corriente si toco el auto o lo lavo?", "No. El alto voltaje está aislado de la carrocería y un monitor de aislamiento lo vigila; si detecta una falla, desconecta. Se puede lavar normal, sin presión directa al puerto de carga."], ["¿Por qué 800 V es mejor que 400 V?", "Para la misma potencia circula la mitad de corriente (P = V × I): menos calor, cables más livianos y carga más rápida."], ["¿Qué es el interruptor de servicio?", "Un corte manual que separa la batería del resto del sistema. Solo lo opera personal capacitado, con EPP y siguiendo el manual."]]}, {"t": "SOC y salud de la batería", "q": [["¿Es mejor cargar poco y seguido o esperar a que baje?", "Poco y seguido. Las cargas parciales dentro de 20–80 % cuidan más la batería que bajarla a 0 %."], ["¿Cómo sé la salud (SOH) de la batería?", "Con el diagnóstico del taller Kia (escáner). Es clave al comprar o vender un eléctrico usado."], ["Marca 0 km y el auto aún anda, ¿por qué?", "El fabricante deja un margen oculto para proteger la celda. No hay que confiarse: el auto limita la potencia y puede detenerse."]]}, {"t": "Carga en el día a día", "q": [["¿Puedo dejarlo conectado toda la noche o varios días?", "Sí. Al llegar al límite fijado el auto deja de cargar. Fija el límite en 80 % en el menú de carga."], ["¿Puedo programar la carga a las 22:00?", "Sí. Los Kia permiten programar la carga desde el menú del auto (y la app, si está disponible); así cae en el horario valle."], ["¿Y si solo uso carga rápida?", "Se puede, pero cuesta más y calienta más la batería. Lo ideal es AC en casa a diario y carga rápida en viajes."]]}, {"t": "Mantenimiento y cuidados", "q": [["¿Cada cuánto es el mantenimiento?", "Según el Manual de garantía y mantenimiento Kia Ecuador 2026, los mantenimientos EV son cada 20.000 km, con alineación, balanceo, rotación y actualización de software cada 10.000 km."], ["¿Qué incluye?", "Filtro de cabina, revisión de batería de 12 V, frenos, suspensión y dirección; reemplazo de líquido de frenos, fluido del reductor y refrigerante del sistema EV según el plan."], ["¿Qué pasa si lo dejo un mes sin usar?", "Déjalo entre 30 y 70 %. La batería grande pierde poco; vigila la batería de 12 V."]]}, {"t": "Freno regenerativo", "q": [["¿Se encienden las luces de freno al soltar el acelerador?", "Sí, cuando la desaceleración por regeneración es suficiente, las luces de freno se encienden para avisar al de atrás."], ["¿Por qué a veces frena menos al soltar?", "Con la batería llena o fría, el BMS acepta poca energía y la regeneración baja. Es normal."], ["¿Las pastillas duran para siempre?", "Duran mucho más, pero los discos pueden oxidarse por poco uso. Se revisan y limpian en cada mantenimiento."]]}, {"t": "Tipos e incentivos", "q": [["¿Qué beneficios tributarios tiene un eléctrico en Ecuador?", "IVA 0 %, exento del ICE, exoneración del impuesto a la propiedad de vehículos (autos particulares), tasa de la ANT de USD 10 y Sppat de USD 0 (Teleamazonas, septiembre de 2026)."], ["¿Y el pico y placa en Quito?", "Los autos eléctricos están exentos de pico y placa en Quito (Primicias, noviembre de 2026). Confirma la ordenanza vigente antes de prometerlo."], ["¿Los híbridos tienen beneficios?", "Están exentos del ICE. Los demás beneficios del eléctrico no aplican igual: confirma en el SRI."], ["¿Me conviene un híbrido o un eléctrico?", "Si recorre menos de ≈ 300 km entre cargas y puede cargar en casa: eléctrico. Si viaja seguido a zonas sin carga: híbrido."]]}, {"t": "Híbridos y enchufables", "q": [["¿Un híbrido se enchufa?", "El HEV no: se recarga solo. El PHEV sí se enchufa y anda 40–100 km solo en eléctrico."], ["¿La batería del híbrido se cambia pronto?", "No. Es pequeña y trabaja en un rango estrecho; Kia Ecuador la garantiza 8 años o 160.000 km en los modelos indicados en su manual."], ["¿Cuándo llegará el hidrógeno?", "No hay FCEV a la venta en Ecuador porque no existen estaciones de hidrógeno."]]}, {"t": "Autonomía en la vida real", "q": [["¿Cuánto pierdo con el aire acondicionado?", "Típicamente 5–15 % según la temperatura; la bomba de calor ayuda en frío."], ["¿Rinde más en ciudad o en carretera?", "En ciudad: velocidades bajas y regeneración. Sobre 90–100 km/h el consumo sube fuerte."], ["¿Llego de Quito a Guayaquil sin cargar?", "Son ≈ 420 km. Con baterías grandes (EV3 o EV4 de 81,4 kWh, EV5 88,1 kWh) es posible bajando a la Costa; con baterías pequeñas planifica una parada."], ["¿Por qué las marcas chinas anuncian más km?", "Usan CLTC o NEDC, ciclos más optimistas. Compara siempre en WLTP."]]}, {"t": "Instalación y carga en casa", "q": [["¿Qué necesito para instalar un wallbox?", "Línea de 220 V, circuito exclusivo con breaker y protección diferencial adecuados, cable del calibre correcto e instalación por un electricista calificado. Pide cotización: depende del tablero y la distancia."], ["¿Necesito un medidor nuevo para la tarifa VE?", "La tarifa VE se tramita con la empresa eléctrica (en Quito, la EEQ). Confirma con ella los requisitos y el medidor vigente."], ["¿Puedo cargar con paneles solares?", "Sí. Un sistema fotovoltaico puede cargar el auto de día; lo ideal es combinarlo con un wallbox programable."]]}, {"t": "Conectores y redes", "q": [["¿Puedo usar un adaptador?", "Solo adaptadores certificados. En carga rápida DC no se usan adaptadores caseros: riesgo de incendio y pérdida de garantía."], ["¿Mi Kia carga en una electrolinera de otra marca?", "Sí, si el conector coincide y la red lo permite. Se paga la tarifa de esa red."]]}, {"t": "Curva y velocidad de carga", "q": [["¿Por qué en un cargador de 350 kW no carga a 350 kW?", "Manda el límite del auto: por ejemplo, un EV3 acepta hasta 128 kW; un EV6, hasta 258 kW."], ["¿Por qué carga lento en la mañana fría?", "La batería fría acepta menos corriente. El preacondicionamiento la calienta antes de llegar al cargador."], ["¿Por qué del 80 al 100 % tarda tanto?", "Es la fase de voltaje constante: el BMS baja la corriente para proteger la celda (la analogía del parqueadero casi lleno)."]]}, {"t": "Pérdidas y planilla", "q": [["¿Cuánto sube la planilla de luz?", "Para 1.200 km al mes: ≈ 190 kWh. Con tarifa VE: ≈ USD 10–19 al mes."], ["¿Las pérdidas cambian según cómo cargo?", "Sí. Con poca potencia (toma de 120 V) se pierde más en proporción; con frío, la batería usa energía en calentarse."]]}, {"t": "Los cálculos", "q": [["¿Por qué usar 85 % de la autonomía declarada?", "Es un ajuste por uso real: pendientes, aire acondicionado, velocidad y peso. Se puede cambiar en la calculadora."], ["¿Los resultados son exactos?", "Son referenciales. Sirven para comparar con datos del cliente; el consumo real depende de cómo y dónde maneja."]]}, {"t": "Garantía", "q": [["¿La garantía de batería pasa al siguiente dueño?", "En seminuevos certificados vendidos por un concesionario Kia se mantiene 8 años o 160.000 km desde la primera venta, si se cumplió el mantenimiento (Manual Kia Ecuador 2026)."], ["¿Qué anula la garantía?", "Talleres no autorizados, no hacer los mantenimientos, modificaciones, daños de terceros o de la naturaleza (inundación) y condiciones extremas (Manual Kia Ecuador 2026)."], ["¿Cubre la pérdida de capacidad?", "Kia Ecuador no publica un porcentaje mínimo. En otros mercados Kia cubre si la capacidad baja de ≈ 70 %: consulta las condiciones antes de prometerlo."]]}, {"t": "Incendio: ¿qué extintor usar?", "q": [["¿Qué extintor debe usar el cliente?", "El extintor del auto (polvo químico seco ABC) sirve solo para un conato pequeño que NO involucra la batería: tapicería, cables de 12 V o una llanta. Si sale humo de la batería o del piso: no lo intentes; evacúa y llama al ECU 911."], ["¿Por qué un extintor no apaga una batería?", "En la fuga térmica las celdas generan su propio calor y gases, y el fuego se reaviva. Los bomberos lo controlan enfriando con mucha agua durante largo tiempo."], ["¿Qué debe tener el taller?", "Extintores ABC y de CO₂ cerca del área de eléctricos para conatos; manta ignífuga para vehículos eléctricos; zona de cuarentena exterior y un plan con bomberos. El extintor clase D (metales) no es para baterías de ion-litio de autos."], ["¿El agua no electrocuta a los bomberos?", "Los bomberos aplican agua con su protocolo para vehículos eléctricos; el sistema está aislado. El manual Kia indica vigilar porque el fuego puede reencenderse."]]}, {"t": "Remolque y viajes", "q": [["¿Puedo remolcar un tráiler con un eléctrico?", "Solo si la ficha del modelo indica capacidad de arrastre. La autonomía baja mucho (≈ 30–50 %)."], ["¿Puedo pasar carga a otro eléctrico?", "Con V2L se puede dar una carga lenta de emergencia (≈ 3 kW): pocos km por hora. Lo correcto es la asistencia en ruta."]]}, {"t": "Lluvia y lavado", "q": [["¿Puedo lavarlo en lavadora automática?", "Sí, siguiendo el manual del modelo (modo de lavado o neutro). Evita la presión directa al puerto de carga."], ["¿Puedo cargar durante una tormenta eléctrica?", "Los equipos tienen protecciones, pero con rayos cerca es prudente no conectar ni desconectar al aire libre."]]}, {"t": "Seguros y choques", "q": [["¿El seguro es más caro?", "Puede ser algo mayor por el costo de reparación. Cotiza con varias aseguradoras y exige reparación en taller Kia."], ["¿Un eléctrico se incendia más que uno a gasolina?", "Las estadísticas disponibles (por ejemplo, de Suecia) indican menos incendios por vehículo que en autos a combustión, pero cuando ocurren son más difíciles de apagar."], ["¿Un choque daña la batería?", "Está protegida por una estructura en el piso. Si hubo golpe por debajo, se inspecciona en el taller; un daño por choque lo cubre el seguro, no la garantía."]]}, {"t": "Reparación y precio de la batería", "q": [["¿Se puede reparar la batería?", "Sí. La mayoría de fallas se resuelven cambiando un componente (BMS, contactores, sensores, fusible) o un módulo, sin cambiar todo el pack. Lo define el diagnóstico del taller Kia."], ["¿Cuánto cuesta?", "En garantía (8 años o 160.000 km) una falla de fabricación no tiene costo. Kia Ecuador no publica precios; referencia de EE. UU. para el EV6: módulos USD 3.000–8.500 y pack completo USD 10.000–15.000 (estimaciones de 2026). Cotiza en el concesionario."], ["¿Cuánto se degrada con los años?", "En promedio ≈ 2 % por año según estudios de flotas; a los 8 años suele conservar más del 80 %."], ["¿Y si un choque daña la batería?", "No lo cubre la garantía: lo cubre el seguro. Por eso conviene una póliza con cobertura total."]]}];
+let fqTema="Todas";
+const norm=t=>t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+g("fqT").innerHTML=["Todas",...FAQ.map(f=>f.t)].map(t=>`<button type="button" data-t="${escH(t)}" class="${t==="Todas"?"on":""}">${escH(t)}</button>`).join("");
+g("fqT").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;fqTema=b.dataset.t;g("fqT").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));faq()});
+g("fqQ").addEventListener("input",faq);
+function faq(){const q=norm(g("fqQ").value.trim());let n=0;
+ g("fqL").innerHTML=FAQ.filter(f=>fqTema==="Todas"||f.t===fqTema).map(f=>{const qs=f.q.filter(x=>!q||norm(x[0]+" "+x[1]+" "+f.t).includes(q));n+=qs.length;return qs.length?`<div class="card"><h2>${escH(f.t)}</h2>${qs.map(x=>`<details class="fq" ${q?"open":""}><summary>${escH(x[0])}</summary><p>${escH(x[1])}</p></details>`).join("")}</div>`:""}).join("")||`<div class="card"><p>No hay respuestas para esa búsqueda. Prueba con otra palabra.</p></div>`;
+ g("fqN").textContent=`${n} respuesta${n===1?"":"s"}`}
+
+/* ---- arranque ---- */
+autoGas();kiaSel();
+try{const P=new URLSearchParams(location.search);if(P.has("km")){g("aKm").value=+P.get("km")||60;g("aDias").value=+P.get("d")||26;if(GAS[+P.get("a")])g("aAuto").value=+P.get("a");autoGas();if(P.get("g"))g("aKmgal").value=+P.get("g");if(K[+P.get("k")])g("aKia").value=+P.get("k");kiaSel()}}catch(e){}
+miCaso();ahorro();comp();destinos();viaje();faq();
+const h=(location.hash||"").slice(1);
+if(h){if(h==="pCalc-kia")ir("pCalc","kia");else if(document.getElementById(h)&&h.startsWith("p"))ir(h,h==="pCalc"?"all":null)}
+}
+
 </script>
 </body>
 </html>
